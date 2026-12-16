@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&family=Roboto+Slab:wght@600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Barlow', sans-serif;
+  --font-logo: 'Roboto Slab', serif;
+  --breakpoint-md: 50rem;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #111111;
+  color: #ffffff;
+  font-family: 'Barlow', sans-serif;
+}
+button, a, select { font: inherit; }
+button { cursor: pointer; }
+a { text-decoration: none; }
+::selection { background: #25afcb; color: #ffffff; }
