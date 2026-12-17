@@ -9,7 +9,17 @@ import Location from './pages/Location';
 export default function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen overflow-x-hidden bg-[#111111] font-sans text-white">
+      <div className="relative isolate min-h-screen overflow-x-hidden bg-[#080808] font-sans text-white">
+        {/* Fundo compartilhado: imagem inteira + gradient em todas as rotas */}
+        <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#080808]">
+          <img
+            src="/images/fundo.png"
+            alt=""
+            className="h-full w-full object-contain object-center"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/80 to-black/90" />
+        </div>
+        <div className="relative z-10">
         <Header />
         <main>
           <Routes>
@@ -21,6 +31,7 @@ export default function App() {
           </Routes>
         </main>
         <Footer />
+        </div>
       </div>
     </BrowserRouter>
   );

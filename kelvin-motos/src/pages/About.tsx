@@ -17,7 +17,7 @@ export default function About() {
           <p>Para confirmar disponibilidade, aplicação e detalhes de cada serviço, entre em contato diretamente com a equipe.</p>
         </div>
       </section>
-      <section className="border-y border-white/10 bg-[#191919] px-6 py-16">
+      <section className="border-y border-white/10 bg-black/55 backdrop-blur-[2px] px-6 py-16">
         <div className="mx-auto grid max-w-[1200px] gap-8 sm:grid-cols-3">
           {[
             ['shield', 'Compromisso', 'Respeito pela moto e pelo cliente.'],
